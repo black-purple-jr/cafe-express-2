@@ -21,7 +21,6 @@
             android:layout_height="?attr/actionBarSize"
             app:navigationIcon="@drawable/ic_arrow_back"
             app:navigationIconTint="?attr/colorOnSurface"
-            app:title=""
             app:titleCentered="true" />
 
     </com.google.android.material.appbar.AppBarLayout>

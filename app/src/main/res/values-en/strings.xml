@@ -11,4 +11,8 @@
     <string name="recap_total">Total : %1$d MAD</string>
     <string name="titre_menu">Our Menu</string>
     <string name="voir_notre_menu">See our menu</string>
+    <string name="titre_recapitulatif">Recap</string>
+
+    <string name="btn_terminer">Finish</string>
+
 </resources>

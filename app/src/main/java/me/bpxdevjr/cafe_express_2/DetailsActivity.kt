@@ -1,5 +1,6 @@
 package me.bpxdevjr.cafe_express_2
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.CheckBox
@@ -46,7 +47,7 @@ class DetailsActivity : AppCompatActivity() {
         val description = intent.getStringExtra("DESCRIPTION")
         val prix = intent.getStringExtra("PRIX")
 
-        var menuItemPrix = prix?.removeSuffix(" DH")?.toInt() ?: 0
+        var menuItemPrix = prix?.removeSuffix(" DH")?.toIntOrNull() ?: 0
 
         menuItemName = findViewById(R.id.menuItemName)
         menuItemDescription = findViewById(R.id.menuItemDescription)
@@ -70,30 +71,39 @@ class DetailsActivity : AppCompatActivity() {
             finish()
         }
 
+        var total: Int = 0
+
+        fun getTailleLabel(): String = when (rgTaille.checkedRadioButtonId) {
+            R.id.rbPetit -> "Petit"
+            R.id.rbMoyen -> "Moyen"
+            R.id.rbGrand -> "Grand"
+            else -> "Moyen"
+        }
+
+        fun calculerTotal(): Int {
+            val prixTaille = when (rgTaille.checkedRadioButtonId) {
+                R.id.rbPetit -> menuItemPrix - 2
+                R.id.rbGrand -> menuItemPrix + 2
+                else -> menuItemPrix
+            }
+            val aEmporte = if (swAEmporter.isChecked) 2 else 0
+            val avecCreme = if (cbCreme.isChecked) 2 else 0
+            return prixTaille + aEmporte + avecCreme
+        }
 
         btnCalculer.setOnClickListener {
-            var prixTaille = 0
 
-            when (rgTaille.checkedRadioButtonId) {
-                R.id.rbPetit -> prixTaille = menuItemPrix - 2
-                R.id.rbMoyen -> prixTaille = menuItemPrix
-                R.id.rbGrand -> prixTaille = menuItemPrix + 2
-            }
-
-            var aEmporte = 0
-            if (swAEmporter.isChecked) {
-                aEmporte = 2
-            }
-
-            var avecCreme = 0
-            if (cbCreme.isChecked) {
-                avecCreme = 2
-            }
-
-            var total = avecCreme + aEmporte + prixTaille
+            total = calculerTotal()
             outputText.text = getString(R.string.recap_total, total)
         }
 
-        btnAjouterAuPanier.setOnClickListener {  }
+        btnAjouterAuPanier.setOnClickListener {
+            val intent = Intent(this, RecapActivity::class.java)
+
+            intent.putExtra("total", calculerTotal())
+            intent.putExtra("nom", nom)
+
+            startActivity(intent)
+        }
     }
 }

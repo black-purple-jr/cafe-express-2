@@ -10,4 +10,6 @@
     <string name="recap_total">Total : %1$d DH</string>
     <string name="titre_menu">Notre Menu</string>
     <string name="voir_notre_menu">Voir notre menu</string>
+    <string name="titre_recapitulatif">Récapitulatif</string>
+    <string name="btn_terminer">Términer</string>
 </resources>
