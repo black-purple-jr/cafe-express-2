@@ -25,7 +25,7 @@ class MenuActivity : AppCompatActivity() {
             insets
         }
 
-        lvMenu = findViewById<ListView>(R.id.lvMenu)
+        lvMenu = findViewById(R.id.lvMenu)
         val boissons: List<Boisson> = listOf(
             Boisson(
                 "Espresso",

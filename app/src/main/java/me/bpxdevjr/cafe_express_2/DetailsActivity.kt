@@ -73,13 +73,6 @@ class DetailsActivity : AppCompatActivity() {
 
         var total: Int = 0
 
-        fun getTailleLabel(): String = when (rgTaille.checkedRadioButtonId) {
-            R.id.rbPetit -> "Petit"
-            R.id.rbMoyen -> "Moyen"
-            R.id.rbGrand -> "Grand"
-            else -> "Moyen"
-        }
-
         fun calculerTotal(): Int {
             val prixTaille = when (rgTaille.checkedRadioButtonId) {
                 R.id.rbPetit -> menuItemPrix - 2
