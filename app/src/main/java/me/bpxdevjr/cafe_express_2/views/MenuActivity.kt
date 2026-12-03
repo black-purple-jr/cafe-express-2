@@ -1,4 +1,4 @@
-package me.bpxdevjr.cafe_express_2
+package me.bpxdevjr.cafe_express_2.views
 
 import android.content.Intent
 import android.os.Bundle
@@ -8,6 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
+import me.bpxdevjr.cafe_express_2.R
 import me.bpxdevjr.cafe_express_2.adapters.MenuAdapter
 import me.bpxdevjr.cafe_express_2.data.Boisson
 
@@ -100,10 +101,15 @@ class MenuActivity : AppCompatActivity() {
                 R.drawable.eau_minerale
             )
         )
-        lvMenu.adapter = MenuAdapter(this, boissons)
 
         val toolbar = findViewById<MaterialToolbar>(R.id.topAppBar)
         toolbar.title = getString(R.string.titre_menu)
+
+        lvMenu.adapter = MenuAdapter(this, boissons)
+
+        toolbar.setOnClickListener {
+            finish()
+        }
 
         lvMenu.setOnItemClickListener { _, _, position, _ ->
             val boisson = boissons[position]

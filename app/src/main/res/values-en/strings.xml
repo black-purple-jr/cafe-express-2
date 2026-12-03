@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cafe Express 2</string>
+    <string name="app_name">Café Express</string>
     <string name="btn_commander">Order</string>
     <string name="btn_calculer">Calculate</string>
     <string name="switch_label">Takeout (+2 MAD)</string>
@@ -10,7 +10,9 @@
     <string name="creme">Cream (+2 MAD)</string>
     <string name="recap_total">Total : %1$d MAD</string>
     <string name="titre_menu">Our Menu</string>
+    <string name="titre_patisserie">Our Bakery</string>
     <string name="voir_notre_menu">See our menu</string>
+    <string name="voir_notre_patisserie">See our bakery</string>
     <string name="titre_recapitulatif">Recap</string>
 
     <string name="btn_terminer">Finish</string>

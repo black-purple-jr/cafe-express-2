@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MenuActivity">
+    tools:context=".views.MenuActivity">
 
     <!-- C'est un Widget qui résèrve de l'espace en haut de la page (AppBar) -->
 
@@ -20,6 +20,8 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             app:title="@string/titre_menu"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="?attr/colorOnSurface"
             app:titleCentered="true" />
 
     </com.google.android.material.appbar.AppBarLayout>

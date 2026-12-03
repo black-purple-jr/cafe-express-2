@@ -1,4 +1,4 @@
-package me.bpxdevjr.cafe_express_2
+package me.bpxdevjr.cafe_express_2.views
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,13 +7,13 @@ import android.widget.CheckBox
 import android.widget.ImageView
 import android.widget.RadioGroup
 import android.widget.TextView
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.SwitchCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
+import me.bpxdevjr.cafe_express_2.R
 
 class DetailsActivity : AppCompatActivity() {
 
@@ -71,7 +71,7 @@ class DetailsActivity : AppCompatActivity() {
             finish()
         }
 
-        var total: Int = 0
+        var total = 0
 
         fun calculerTotal(): Int {
             val prixTaille = when (rgTaille.checkedRadioButtonId) {

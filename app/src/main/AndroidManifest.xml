@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CafeExpress2">
         <activity
-            android:name=".MainActivity"
+            android:name=".views.MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -22,15 +22,19 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".MenuActivity"
+            android:name=".views.MenuActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".DetailsActivity"
+            android:name=".views.DetailsActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".RecapActivity"
+            android:name=".views.RecapActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".views.PatisserieActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

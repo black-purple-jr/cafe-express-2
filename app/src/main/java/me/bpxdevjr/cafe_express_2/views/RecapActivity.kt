@@ -1,4 +1,4 @@
-package me.bpxdevjr.cafe_express_2
+package me.bpxdevjr.cafe_express_2.views
 
 import android.os.Bundle
 import android.widget.Button
@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
+import me.bpxdevjr.cafe_express_2.R
 
 class RecapActivity : AppCompatActivity() {
 

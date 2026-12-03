@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Cafe Express 2</string>
+    <string name="app_name">Café Express</string>
     <string name="btn_commander">Commander</string>
     <string name="btn_calculer">Calculer</string>
     <string name="switch_label">À emporter (+2 DH)</string>
@@ -9,7 +9,9 @@
     <string name="creme">Crème (+2 DH)</string>
     <string name="recap_total">Total : %1$d DH</string>
     <string name="titre_menu">Notre Menu</string>
+    <string name="titre_patisserie">Notre Patisserie</string>
     <string name="voir_notre_menu">Voir notre menu</string>
+    <string name="voir_notre_patisserie">Voir notre patisserie</string>
     <string name="titre_recapitulatif">Récapitulatif</string>
     <string name="btn_terminer">Términer</string>
 </resources>
