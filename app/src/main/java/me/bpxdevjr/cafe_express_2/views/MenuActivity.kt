@@ -31,73 +31,73 @@ class MenuActivity : AppCompatActivity() {
             Boisson(
                 "Espresso",
                 "Court et intense",
-                "10 DH",
+                10,
                 R.drawable.espresso
             ),
             Boisson(
                 "Café crème",
                 "Espresso et lait chaud",
-                "12 DH",
+                12,
                 R.drawable.cafe_creme
             ),
             Boisson(
                 "Américano",
                 "Espresso allongé d'eau chaude",
-                "12 DH",
+                12,
                 R.drawable.americano
             ),
             Boisson(
                 "Cappuccino",
                 "Mousse de lait onctueuse",
-                "15 DH",
+                15,
                 R.drawable.cappuccino
             ),
             Boisson(
                 "Latte",
                 "Beaucoup de lait, doux",
-                "15 DH",
+                15,
                 R.drawable.latte
             ),
             Boisson(
                 "Moka",
                 "Café et chocolat",
-                "17 DH",
+                17,
                 R.drawable.moka
             ),
             Boisson(
                 "Thé à la menthe",
                 "Thé vert, menthe fraîche",
-                "8 DH",
+                8,
                 R.drawable.the_a_la_menthe
             ),
             Boisson(
                 "Thé vert",
                 "Nature, sans sucre",
-                "9 DH",
+                9,
                 R.drawable.the_vert
             ),
             Boisson(
                 "Chocolat chaud",
                 "Cacao et lait",
-                "14 DH",
+                14,
                 R.drawable.chocolat_chaud
             ),
             Boisson(
                 "Jus d'orange",
                 "Pressé minute",
-                "12 DH",
+                12,
                 R.drawable.jus_orange
             ),
             Boisson(
                 "Smoothie fraise",
                 "Fraise, banane, yaourt",
-                "18 DH",
+                18,
                 R.drawable.smoothie_fraise
             ),
             Boisson(
                 "Eau minérale",
                 "50 cl",
-                "5 DH",
+                5,
                 R.drawable.eau_minerale
             )
         )

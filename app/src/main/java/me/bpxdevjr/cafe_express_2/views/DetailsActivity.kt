@@ -45,9 +45,8 @@ class DetailsActivity : AppCompatActivity() {
         val image = intent.getIntExtra("IMAGE", 0)
         val nom = intent.getStringExtra("NOM")
         val description = intent.getStringExtra("DESCRIPTION")
-        val prix = intent.getStringExtra("PRIX")
+        val prix = intent.getIntExtra("PRIX", 0)
 
-        var menuItemPrix = prix?.removeSuffix(" DH")?.toIntOrNull() ?: 0
 
         menuItemName = findViewById(R.id.menuItemName)
         menuItemDescription = findViewById(R.id.menuItemDescription)
@@ -75,9 +74,9 @@ class DetailsActivity : AppCompatActivity() {
 
         fun calculerTotal(): Int {
             val prixTaille = when (rgTaille.checkedRadioButtonId) {
-                R.id.rbPetit -> menuItemPrix - 2
-                R.id.rbGrand -> menuItemPrix + 2
-                else -> menuItemPrix
+                R.id.rbPetit -> prix - 2
+                R.id.rbGrand -> prix + 2
+                else -> prix
             }
             val aEmporte = if (swAEmporter.isChecked) 2 else 0
             val avecCreme = if (cbCreme.isChecked) 2 else 0
